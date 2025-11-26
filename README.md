@@ -26,4 +26,4 @@ Bu veritabanı sistemi şunları yapabilir:
 
 ## 👨‍💻 Geliştirici
 
-**Furkan Yurt** - Endüstri Mühendisi & Veri Meraklısı
+**Furkan Yurt** - Endüstri Mühendisi 
